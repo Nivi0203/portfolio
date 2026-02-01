@@ -1,0 +1,46 @@
+body {
+    font-family: Arial;
+    margin: 0;
+    background: #f4f4f4;
+}
+
+/* Navbar */
+.navbar {
+    background: black;
+    color: white;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    margin-left: 15px;
+}
+
+/* Sections */
+.section {
+    padding: 40px;
+    margin: 20px;
+    background: white;
+    border-radius: 8px;
+}
+
+/* Footer */
+.footer {
+    text-align: center;
+    background: black;
+    color: #f4f4f4;
+    padding: 10px;
+}
+.dark {
+    background-color: black;
+    color: white;
+}
+.actions {
+  margin: 40px;
+  padding: 20px;
+  text-align: center;
+}
+
