@@ -17,12 +17,14 @@ body {
     color: white;
     text-decoration: none;
     margin-left: 15px;
+    gap: 15px;
+
 }
 
 /* Sections */
 .section {
-    padding: 40px;
-    margin: 20px;
+    max-width: 900px;
+    margin: 20px auto;
     background: white;
     border-radius: 8px;
 }
@@ -34,24 +36,30 @@ body {
     color: #f4f4f4;
     padding: 10px;
 }
-.dark {
-    background-color: black;
-    color: white;
-}
 .actions {
   margin: 40px;
   padding: 20px;
   text-align: center;
 }
-#projects {
-  margin-top: 40px;
-  padding: 20px;
-}
 
-#projects div {
-  background: #f3f3f3;
-  padding: 15px;
+.project-card {
+  background: white;
+  padding: 20px;
+  margin: 20px 0;
   border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+a {
+  display: inline-block;
+  background: #007bff;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 4px;
+  text-decoration: none;
+}
+a:hover {
+  opacity: 0.85;
+  cursor: pointer;
 }
 
 
